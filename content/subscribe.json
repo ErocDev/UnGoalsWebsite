@@ -1,0 +1,41 @@
+{
+    "title": "Want to Find Out More?",
+    "caption": "Subscribe to our newsletter for monthly updates on the latest accidents, city improvements and other news",
+    "image": {
+        "path": "/images/subscribe/want-to-find-out-more.png",
+        "alternativeText": "newsletter"
+    },
+    "formInputs": [
+        {
+            "name": "firstName",
+            "type": "text",
+            "placeholder": "Enter Your First Name",
+            "required": ""
+        },
+        {
+            "name": "lastName",
+            "type": "text",
+            "placeholder": "Enter Your Last Name",
+            "required": ""
+        },
+        {
+            "name": "email",
+            "type": "email",
+            "placeholder": "Enter Your Email",
+            "required": ""
+        },
+        {
+            "name": "comment",
+            "type": "text",
+            "placeholder": "Enter Your Comment (Optional)"
+        },
+        {
+            "type": "submit",
+            "value": "Subscribe"
+        }
+    ],
+    "formOutput": {
+        "name": "status",
+        "for": "name email"
+    }
+}

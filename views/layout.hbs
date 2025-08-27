@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>{{title}}</title>
+    <link rel="icon" href="data:,">
+    <link rel='stylesheet' href='/styles/style.css'>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    {{#each _scripts}}
+    <script src="{{this}}" defer></script>
+    {{/each}}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body data-path="{{_path}}">
+    <header>
+        <nav id="primary-nav-bar">
+            <ul>
+                {{#each _primaryNavItems}}
+                {{#if @index}}
+                <li class="vertical-separator"></li>
+                {{/if}}
+
+                <li>
+                    <a href="{{@key}}" class="nav-item{{#if active}} active{{/if}}">{{name}}</a>
+                </li>
+                {{/each}}
+            </ul>
+        </nav>
+
+        {{#if _secondaryNavItems}}
+        <nav id="secondary-nav-bar">
+            <ul>
+                {{#each _secondaryNavItems}}
+                {{#if @index}}
+                <li class="vertical-separator"></li>
+                {{/if}}
+
+                <li>
+                    <a href="{{@key}}" class="nav-item{{#if active}} active{{/if}}">{{name}}</a>
+                </li>
+                {{/each}}
+            </ul>
+        </nav>
+        {{/if}}
+    </header>
+    {{{body}}}
+    <footer>
+        {{#with _footer}}
+        <p>{{footer}}</p>
+        {{#with contact}}
+        <p><a href="mailto:{{email}}">{{contactText}}</a></p>
+        {{/with}}
+        {{/with}}
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<main>
+    <section class="team-top">
+        <h1>{{title}}</h1>
+        <p>{{caption}}</p>
+    </section>
+    <div class="team-members">
+        {{#each members}}
+        <article class="member">
+            <figure>
+                <img src="{{imagePath}}" alt="{{name}}">
+            </figure>
+            <div class="text">
+                <h2>{{name}}</h2>
+                <h3>{{role}}</h3>
+                <p>{{biography}}</p>
+            </div>
+        </article>
+        {{/each}}
+    </div>
+    <div class="team-table">
+        <table>
+            {{#with responsibilitiesTable}}
+            <thead>
+                <tr>
+                    {{#each headData}}
+                    <td>{{this}}</td>
+                    {{/each}}
+                </tr>
+            </thead>
+            <tbody>
+                {{#each bodyRows}}
+                <tr>
+                    {{#each this}}
+                    <td>{{this}}</td>
+                    {{/each}}
+                </tr>
+                {{/each}}
+            </tbody>
+            {{/with}}
+        </table>
+    </div>
+</main>

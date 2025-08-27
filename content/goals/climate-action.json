@@ -1,0 +1,34 @@
+{
+    "goal": "climate-action",
+    "title": "Climate Action",
+    "caption": "Climate change is a global challenge that affects everyone, everywhere",
+    "reference": "Caption from UN Sustainable Goals Website - https://www.un.org/sustainabledevelopment/sustainable-development-goals/",
+    "summary": {
+        "title": "Summary Points",
+        "points": [
+            "Action must be taken as soon as possible to stop climate change",
+            "Climate change is a big threat to humanity",
+            "The significant impact of climate change affects the world as a whole, from countries to small communities everyone is involved"
+        ]
+    },
+    "segments": [
+        {
+            "title": "How Are We Affected?",
+            "section": "goals-middle",
+            "text": "Climate change contributes to more common and intense extreme weather events, rising temperatures and our health. Climate change also has a big impact on our national economy as our agriculture and infrastructure is in danger",
+            "image": {
+                "path": "/images/goals/climate-action/extreme-weather.png",
+                "alternativeText": "Picture of extreme weather"
+            }
+        },
+        {
+            "title": "How You Can Help",
+            "section": "goals-bottom",
+            "text": "It is not too late to help beat Climate Change. It is important that everyone is aware so that everyone can work to reduce their carbon pollution. You can also switch to a cleaner energy provider to reduce the amount of fossil fuels being burnt into our atmosphere",
+            "image": {
+                "path": "/images/goals/climate-action/planting-tree.jpg",
+                "alternativeText": "Picture of people planting trees"
+            }
+        }
+    ]
+}

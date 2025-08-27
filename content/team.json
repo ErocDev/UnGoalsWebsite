@@ -1,0 +1,244 @@
+{
+    "title": "Meet Our Team",
+    "caption": "We are a group of people that are passionate about the environment and want to make Norwich a better place for the community",
+    "members": [
+        {
+            "name": "Eric Tse",
+            "role": "Team Leader",
+            "biography": "A computing science student with experience in creating projects using C, Java and Python",
+            "imagePath": "/images/team/team-member-placeholder.png"
+        },
+        {
+            "name": "Armandas Kriksciunas",
+            "role": "Design Lead",
+            "biography": "Programmer who enjoys making apps with C# and games using Unity",
+            "imagePath": "/images/team/team-member-placeholder.png"
+        },
+        {
+            "name": "Yehor Kulebiakin",
+            "role": "Markup Lead",
+            "biography": "An ambitious student with more than 6 years in C++ and interest in CG",
+            "imagePath": "/images/team/team-member-placeholder.png"
+        },
+        {
+            "name": "Arbri Fana",
+            "role": "JavaScript Lead",
+            "biography": "A computer science undergraduate with hands-on experience in Python and JavaScript.",
+            "imagePath": "/images/team/team-member-placeholder.png"
+        }
+    ],
+    "responsibilitiesTable": {
+        "headData": [
+            "Page/Element",
+            "Area",
+            "Contributors"
+        ],
+        "bodyRows": [
+            [
+                "Index",
+                "Markup",
+                "Armandas, Eric"
+            ],
+            [
+                "Index",
+                "Styling",
+                "Armandas"
+            ],
+            [
+                "Index",
+                "Mobile Styling",
+                "Armandas, Eric"
+            ],
+            [
+                "Index",
+                "Server Side Scripting",
+                "Armandas, Eric"
+            ],
+            [
+                "Index",
+                "Page Content",
+                "Eric"
+            ],
+            [
+                "Team",
+                "Markup",
+                "Yehor"
+            ],
+            [
+                "Team",
+                "Styling",
+                "Armandas, Yehor"
+            ],
+            [
+                "Team",
+                "Mobile Styling",
+                "Eric, Armandas"
+            ],
+            [
+                "Team",
+                "Server Side Scripting",
+                "Yehor"
+            ],
+            [
+                "Team",
+                "Page Content",
+                "Arbri, Eric, Yehor"
+            ],
+            [
+                "Goals",
+                "Markup",
+                "Yehor"
+            ],
+            [
+                "Goals",
+                "Styling",
+                "Armandas"
+            ],
+            [
+                "Goals",
+                "Mobile Styling",
+                "Armandas, Eric"
+            ],
+            [
+                "Goals",
+                "Server Side Scripting",
+                "Yehor"
+            ],
+            [
+                "Clean Water and Sanitation",
+                "Page Content",
+                "Eric"
+            ],
+            [
+                "Affordable and Clean Energy",
+                "Page Content",
+                "Eric"
+            ],
+            [
+                "Climate Action",
+                "Page Content",
+                "Eric"
+            ],
+            [
+                "Subscribe",
+                "Markup",
+                "Yehor"
+            ],
+            [
+                "Subscribe",
+                "Styling",
+                "Armandas, Yehor"
+            ],
+            [
+                "Subscribe",
+                "Mobile Styling",
+                "Armandas"
+            ],
+            [
+                "Subscribe",
+                "Client Side Scripting",
+                "Yehor"
+            ],
+            [
+                "Subscribe",
+                "Server Side Scripting",
+                "Yehor"
+            ],
+            [
+                "Subscribe",
+                "Page Content",
+                "Yehor"
+            ],
+            [
+                "News",
+                "Markup",
+                "Armandas, Eric, Yehor"
+            ],
+            [
+                "News",
+                "Styling",
+                "Armandas, Yehor"
+            ],
+            [
+                "News",
+                "Mobile Styling",
+                "Eric, Armandas"
+            ],
+            [
+                "News",
+                "Client Side Scripting",
+                "Yehor"
+            ],
+            [
+                "News",
+                "Server Side Scripting",
+                "Yehor"
+            ],
+            [
+                "News",
+                "Page Content",
+                "Eric, Yehor"
+            ],
+            [
+                "Primary Navigation",
+                "Markup",
+                "Arbri, Eric, Yehor"
+            ],
+            [
+                "Primary Navigation",
+                "Styling",
+                "Armandas, Yehor"
+            ],
+            [
+                "Primary Navigation",
+                "Server Side Scripting",
+                "Yehor"
+            ],
+            [
+                "Primary Navigation",
+                "Page Content",
+                "Arbri, Eric, Yehor"
+            ],
+            [
+                "Secondary Navigation",
+                "Markup",
+                "Yehor"
+            ],
+            [
+                "Secondary Navigation",
+                "Styling",
+                "Armandas, Yehor"
+            ],
+            [
+                "Secondary Navigation",
+                "Server Side Scripting",
+                "Yehor"
+            ],
+            [
+                "Secondary Navigation",
+                "Page Content",
+                "Yehor"
+            ],
+            [
+                "Footer",
+                "Markup",
+                "Eric"
+            ],
+            [
+                "Footer",
+                "Styling",
+                "Eric"
+            ],
+            [
+                "Footer",
+                "Server Side Scripting",
+                "Eric"
+            ],
+            [
+                "Footer",
+                "Page Content",
+                "Eric"
+            ]
+        ]
+    }
+}

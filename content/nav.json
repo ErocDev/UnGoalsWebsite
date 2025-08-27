@@ -1,0 +1,14 @@
+{
+    "/": {
+        "name": "Home"
+    },
+    "/goals": {
+        "name": "Goals"
+    },
+    "/team": {
+        "name": "Team"
+    },
+    "/subscribe": {
+        "name": "Subscribe"
+    }
+}

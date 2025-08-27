@@ -1,0 +1,41 @@
+[
+    {
+        "id": "3",
+        "heading": "Mike Stonard to unveil ambitious 10-year climate action plan at climate conference",
+        "text": "Leader of Norwich City Council, Mike Stonard, is set to announce an ambitious programme of action to address climate change at The Norwich Society’s Climate Conference on Thursday 3 October.",
+        "image": {
+            "path": "/images/news/climate-action-plan.png",
+            "alternativeText": "Picture of Norwich"
+        },
+        "link": {
+            "text": "Read More",
+            "reference": "https://www.norwich.gov.uk/news/article/754/mike_stonard_to_unveil_ambitious_10-year_climate_action_plan_at_climate_conference"
+        }
+    },
+    {
+        "id": "2",
+        "heading": "Anglian Water invest £1.7m into Norwich's sewer network",
+        "text": "“Damaged pipes put the sewer network under a lot of pressure, which can result in burst sewer pipes. If repairs are not made in good time, this can cause a loss of drainage and toilet facilities for customers, as well as risking flooding and pollution in the natural environment.”",
+        "image": {
+            "path": "/images/news/anglian-water-norwich.jpeg",
+            "alternativeText": "Picture of Norwich"
+        },
+        "link": {
+            "text": "Read More",
+            "reference": "https://www.watermagazine.co.uk/2024/05/17/anglian-water-invest-1-7m-into-norwichs-sewer-network/"
+        }
+    },
+    {
+        "id": "1",
+        "heading": "Norfolk councils face skyrocketing energy bills last year",
+        "text": "Norfolk's cash-strapped councils are facing huge increases in their energy bills, with costs doubling for most and even trebling for one.",
+        "image": {
+            "path": "/images/news/councils-energy-bills.jpg",
+            "alternativeText": "Norwich Council"
+        },
+        "link": {
+            "text": "Read More",
+            "reference": "https://www.edp24.co.uk/news/24042965.norfolk-councils-face-skyrocketing-energy-bills-last-year/"
+        }
+    }
+]

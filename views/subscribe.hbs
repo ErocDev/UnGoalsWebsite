@@ -1,0 +1,19 @@
+<main>
+    <div>
+        <h1>{{title}}</h1>
+        <p>{{caption}}</p>
+    </div>
+    <div>
+        <figure>
+            <img src="{{image.path}}" alt="{{image.alternativeText}}">
+        </figure>
+        <form action="/subscribe" method="post">
+            {{#each formInputs}}
+            <input {{#each this}} {{@key}}="{{this}}" {{/each}}>
+            {{/each}}
+            {{#with formOutput}}
+            <output {{#each this}} {{@key}}="{{this}}" {{/each}}></output>
+            {{/with}}
+        </form>
+    </div>
+</main>

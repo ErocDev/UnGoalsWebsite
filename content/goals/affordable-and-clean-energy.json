@@ -1,0 +1,33 @@
+{
+    "goal": "clean-energy",
+    "title": "Affordable & Clean Energy",
+    "caption": "Energy is central to nearly every major challenge and opportunity",
+    "reference": "Caption from UN Sustainable Goals Website - https://www.un.org/sustainabledevelopment/sustainable-development-goals/",
+    "summary": {
+        "title": "Summary Points",
+        "points": [
+            "Reliance on fossil fuels are not sustainability and harmful to the environment we live in",
+            "Change must happen as soon as possible to help the battle against climate change"
+        ]
+    },
+    "segments": [
+        {
+            "title": "The Impact of \"Dirty\" Energy",
+            "section": "goals-middle",
+            "text": "Fossil fuels create pollution and are the largest contributor to emissions, heavily impacting climate change. It is important that we switch to more sustainable and \"cleaner\" sources of energy to help with the battle against climate change",
+            "image": {
+                "path": "/images/goals/affordable-and-clean-energy/the-impact-of-energy.png",
+                "alternativeText": "Picture of electrical home appliances"
+            }
+        },
+        {
+            "title": "Importance of Clean Energy",
+            "section": "goals-bottom",
+            "text": "Clean energy is cheaper as no costs on transportation of fuels will be incurred. Furthermore, clean energy does not contribute to toxic buildup in our air and water. It does not have any environmental impact ",
+            "image": {
+                "path": "/images/goals/affordable-and-clean-energy/importance-of-cleaner-energy.png",
+                "alternativeText": "Picture of hydroelectric power plant"
+            }
+        }
+    ]
+}

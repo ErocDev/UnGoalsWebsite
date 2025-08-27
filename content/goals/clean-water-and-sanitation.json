@@ -1,0 +1,34 @@
+{
+    "goal": "clean-water",
+    "title": "Clean Water And Sanitation",
+    "caption": "Clean, accessible water for all is an essential part of the world we want to live in",
+    "reference": "Caption from UN Sustainable Goals Website - https://www.un.org/sustainabledevelopment/sustainable-development-goals/",
+    "summary": {
+        "title": "Summary Points",
+        "points": [
+            "Access to water is a human right",
+            "Ensuring that everyone has access to sustainable water is critical",
+            "Managing water sustainability can contribute to our economic growth"
+        ]
+    },
+    "segments": [
+        {
+            "title": "Importance of Clean Water",
+            "section": "goals-middle",
+            "text": "By working on our water sustainability, we can preserve our water ecosystems and take action on climate change",
+            "image": {
+                "path": "/images/goals/clean-water-and-sanitation/ethiopia-water.png",
+                "alternativeText": "Picture of hand picking up water"
+            }
+        },
+        {
+            "title": "Water Accessibility",
+            "section": "goals-bottom",
+            "text": "Access to water is a human right, it is essential to health, food security and ecosystems",
+            "image": {
+                "path": "/images/goals/clean-water-and-sanitation/drinking-water-tap.png",
+                "alternativeText": "Picture water coming through tap"
+            }
+        }
+    ]
+}

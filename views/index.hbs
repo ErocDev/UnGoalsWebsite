@@ -1,0 +1,28 @@
+<main>
+    {{#each sections}}
+    <section class="{{section}}">
+        <div class="text">
+            <h1>{{title}}</h1>
+            <p>{{text}}</p>
+        </div>
+        <figure>
+            {{#with image}}
+            <img src='{{path}}' alt="{{alternativeText}}">
+            {{/with}}
+        </figure>
+    </section>
+    {{/each}}
+    <section class="home-news">
+        <h1>{{newsHeading}}</h1>
+        <div class="news-item">
+            <div class="news-article">
+                <div class="text"></div>
+                <figure></figure>
+            </div>
+            <div class="news-interact">
+                <i class="fa-solid fa-arrow-left"></i>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+        </div>
+    </section>
+</main>

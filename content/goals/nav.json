@@ -1,0 +1,11 @@
+{
+    "/goals/clean-water-and-sanitation": {
+        "name": "Clean Water and Sanitation"
+    },
+    "/goals/affordable-and-clean-energy": {
+        "name": "Affordable and Clean Energy"
+    },
+    "/goals/climate-action": {
+        "name": "Climate Action"
+    }
+}

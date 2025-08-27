@@ -1,0 +1,25 @@
+{
+    "title": "We are pushing for change in norwich",
+    "sections": [
+        {
+            "title": "We are pushing for change in norwich",
+            "section": "home-top",
+            "text": "To achieve a better and more sustainable future we must take action on the global challenges we face.",
+            "image": {
+                "path": "/images/index/Windmill-Solarpanel.jpeg",
+                "alternativeText": "Solar panel with windmill in the background"
+            }
+        },
+        {
+            "title": "A sustainable and Cleaner future",
+            "section": "home-middle",
+            "text": "We aim that by 2030, we can have a future where everyone has access to good work, education and health care.With less pollution, we can begin to see less damage to the environment.",
+            "reference": "'by 2030' from UN Sustainable Goals Website - https://www.un.org/sustainabledevelopment/sustainable-development-goals/",
+            "image": {
+                "path": "/images/index/un-goals.jpeg",
+                "alternativeText": "Un Sustainability Goals"
+            }
+        }
+    ],
+    "newsHeading": "Latest News And Updates"
+}
